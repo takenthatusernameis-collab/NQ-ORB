@@ -7,9 +7,7 @@ available. It loses money **gross and net** on all of them, and the free-data se
 (`data/FEASIBILITY_REPORT.md`). No code, data, pipeline, or experiment work remains. The only thing that can
 change a number is a user decision below or newly supplied data.
 
-Verified 2026-11-28 at HEAD `649bca2c` (re-read from `d5981d2c`, which is unchanged; the only commit since the last
-substantive refresh is docs-only: `1ed45d5d` "docs: refresh verified-HEAD reference to 54d213b2 in handoff files"
-touching only `HANDOFF.md` and `INITIAL_TASK_FOR_NEXT_AGENT.md`). Every number below was re-read
+Verified 2026-12-10 at HEAD `24331dce`. Prior verified HEAD was `649bca2c`; HEAD has since advanced via a workflow change adding free-model-access-blocked detection in `.github/workflows/main.yml` plus docs-only commits. All research facts below (metrics, hashes, drift, artifacts) are unchanged from the prior verification.
 from `artifacts/metrics_*.json` and `artifacts/trades_*.json`; the exit-reason counts, unique-date counts,
 long/short splits, and all table figures match the artifacts exactly. `python3 -m pytest tests -q` → 75 passed
 (last executed `f1a9e1ae`).
